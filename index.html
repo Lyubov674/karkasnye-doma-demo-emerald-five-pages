@@ -6,14 +6,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{компания}} · каркасно-панельные дома и бани по этапам</title>
 <meta name="description" content="Строительство каркасно-панельных домов и бань в {{город}}: пять этапов, смета в договоре, оплата после приёмки каждого этапа по акту.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%274%27 y=%274%27 width=%2724%27 height=%2724%27 fill=%27none%27 stroke=%27%233e6fb4%27 stroke-width=%275%27/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%274%27 y=%274%27 width=%2724%27 height=%2724%27 fill=%27none%27 stroke=%27%23b4763a%27 stroke-width=%275%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="vibe.css">
 <style>
   /* ---- тема: мёд и небо (светлая, по картинке заказчика каркас2.png) -------- */
   .v-page {
-    --v-canvas: #f0f3f5; --v-surface: #ffffff;
-    --v-ink: #2a2921; --v-ink-soft: #6b6a60;
-    --v-accent: #3e6fb4; --v-accent-ink: #ffffff;
+    --v-canvas: #eef0f2; --v-surface: #ffffff;
+    --v-ink: #171a1d; --v-ink-soft: #6b7078;
+    --v-accent: #b4763a; --v-accent-ink: #fbf6ef;
     --v-font-display: "Helvetica Neue", Helvetica, Arial, sans-serif;
     --v-font-text: "Helvetica Neue", Helvetica, Arial, sans-serif;
     --v-t-xs: clamp(0.7rem, 0.68rem + 0.12vw, 0.76rem);
@@ -23,7 +23,7 @@
     --v-t-xl: clamp(1.4rem, 1.2rem + 1vw, 1.9rem);
     --v-t-2xl: clamp(1.7rem, 1.35rem + 1.8vw, 2.7rem);
     --v-t-3xl: clamp(2.1rem, 1.5rem + 3vw, 3.8rem);
-    --v-shadow-color: 42 41 33;
+    --v-shadow-color: 23 26 29;
     --v-e1: 0 1px 2px rgb(var(--v-shadow-color) / .08), 0 6px 18px rgb(var(--v-shadow-color) / .08);
     --v-e2: 0 2px 6px rgb(var(--v-shadow-color) / .08), 0 18px 48px rgb(var(--v-shadow-color) / .12);
     --v-radius: 4px;
@@ -33,12 +33,12 @@
   .v-page .v-display { font-weight: 700; letter-spacing: -0.02em; }
   .v-page .v-display--xl { letter-spacing: -0.03em; }
   .v-page .v-btn { position: relative; isolation: isolate; overflow: visible; border-radius: 3px;
-    background: #159c64; color: #ffffff;
-    box-shadow: 0 0 14px rgb(21 156 100 / .38), 0 0 32px rgb(21 156 100 / .18); }
-  .v-page a.v-btn { color: #ffffff; }           /* перебивает .v-page a { color: inherit } */
+    background: #b4763a; color: #fbf6ef;
+    box-shadow: 0 0 14px rgb(180 118 58 / .38), 0 0 32px rgb(180 118 58 / .18); }
+  .v-page a.v-btn { color: #fbf6ef; }           /* перебивает .v-page a { color: inherit } */
   .v-page .v-btn > span { position: relative; z-index: 2; }
   .v-page .v-btn::before, .v-page .v-btn::after { content: none !important; }
-  .v-page .v-btn:hover { box-shadow: 0 0 18px rgb(21 156 100 / .5), 0 0 44px rgb(21 156 100 / .24); }
+  .v-page .v-btn:hover { box-shadow: 0 0 18px rgb(180 118 58 / .5), 0 0 44px rgb(180 118 58 / .24); }
   .v-page .v-label { font-weight: 500; }
   .v-page img { content-visibility: auto; }
 
@@ -59,15 +59,15 @@
   .folio__cta { position: absolute; left: 50%; bottom: calc(100% + 1.4rem); transform: translateX(-50%); writing-mode: vertical-rl; white-space: nowrap; pointer-events: auto;
     font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; font-weight: 600; color: var(--v-accent); text-decoration: none;
     padding: .5rem .5rem; margin-bottom: -.5rem; }
-  .folio.is-dark { --v-ink: #2a2921; --v-ink-soft: #6b6a60; --v-canvas: #ffffff;
-    --v-hair-strong: color-mix(in oklab, #2a2921 38%, transparent); }
-  .folio.is-dark .folio__dot span b { color: #2a2921; }
-  .folio.is-dark .folio__dot span { color: #6b6a60; }
-  .folio.is-warm { --v-ink: #2a2921; --v-ink-soft: #6b5636; --v-canvas: #c9a26b; --v-accent: #2a2921;
-    --v-hair-strong: color-mix(in oklab, #2a2921 55%, transparent); }
-  .folio.is-warm .folio__dot span b { color: #2a2921; }
-  .folio.is-warm .folio__dot span { color: #6b5636; }
-  .folio.is-warm .folio__cta { color: #2a2921; }
+  .folio.is-dark { --v-ink: #f2f1ee; --v-ink-soft: #a7abb1; --v-canvas: #171a1d;
+    --v-hair-strong: color-mix(in oklab, #f2f1ee 32%, transparent); }
+  .folio.is-dark .folio__dot span b { color: #f2f1ee; }
+  .folio.is-dark .folio__dot span { color: #a7abb1; }
+  .folio.is-warm { --v-ink: #fbf6ef; --v-ink-soft: #f0dfc9; --v-canvas: #b4763a; --v-accent: #fbf6ef;
+    --v-hair-strong: color-mix(in oklab, #fbf6ef 55%, transparent); }
+  .folio.is-warm .folio__dot span b { color: #fbf6ef; }
+  .folio.is-warm .folio__dot span { color: #f0dfc9; }
+  .folio.is-warm .folio__cta { color: #fbf6ef; }
   .folio-m { display: none; }
   @media (max-width: 860px) {
     .folio { display: none; }
@@ -79,9 +79,9 @@
     .folio-m b { color: var(--v-ink); font-weight: 600; }
     .folio-m a { pointer-events: auto; color: var(--v-accent); font-weight: 600; text-decoration: none; padding: .8rem 0 .8rem .75rem; margin: -.8rem 0; white-space: nowrap; }
     .folio-m__bar { position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: var(--v-accent); transform-origin: left; transform: scaleX(0); }
-    .folio-m.is-dark { --v-ink: #2a2921; --v-ink-soft: #6b6a60; --v-canvas: #ffffff; }
-    .folio-m.is-warm { --v-ink: #2a2921; --v-ink-soft: #6b5636; --v-canvas: #c9a26b; }
-    .folio-m.is-warm a { color: #2a2921; }
+    .folio-m.is-dark { --v-ink: #f2f1ee; --v-ink-soft: #a7abb1; --v-canvas: #171a1d; }
+    .folio-m.is-warm { --v-ink: #fbf6ef; --v-ink-soft: #f0dfc9; --v-canvas: #b4763a; }
+    .folio-m.is-warm a { color: #fbf6ef; }
   }
 
   /* ---- титульный лист: «стройка наоборот», закреплённая сцена --------------------- */
@@ -92,8 +92,8 @@
   .v-page .cover__img { position: absolute; inset: 0; width: 100%; max-width: none; height: 100%; object-fit: cover; object-position: 62% 50%; content-visibility: visible; will-change: opacity; }
   .cover__scrim { position: absolute; inset: 0; z-index: 2; pointer-events: none;
     background:
-      linear-gradient(to right, rgb(240 243 245 / .96) 0%, rgb(240 243 245 / .93) 27%, rgb(240 243 245 / .76) 37%, rgb(240 243 245 / .3) 47%, rgb(240 243 245 / 0) 58%),
-      linear-gradient(to top, rgb(240 243 245 / .2) 0%, rgb(240 243 245 / 0) 18%); }
+      linear-gradient(to right, rgb(238 240 242 / .96) 0%, rgb(238 240 242 / .93) 27%, rgb(238 240 242 / .76) 37%, rgb(238 240 242 / .3) 47%, rgb(238 240 242 / 0) 58%),
+      linear-gradient(to top, rgb(238 240 242 / .2) 0%, rgb(238 240 242 / 0) 18%); }
   .cover .title { position: relative; z-index: 6; height: 100svh; display: flex; flex-direction: column; justify-content: space-between; padding-block: var(--v-6) var(--v-5); }
   .title__head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--v-4); padding-bottom: var(--v-4); border-bottom: 1px solid var(--v-hair-strong); }
   .title__mark { font-family: var(--v-font-display); font-weight: 700; font-size: var(--v-t-base); letter-spacing: -.01em; text-decoration: none; display: inline-flex; align-items: center; gap: .5em; }
@@ -104,7 +104,7 @@
   .title__body { position: relative; z-index: 6; padding-block: clamp(1rem, 3vh, 2.5rem); max-width: 60rem; }
   /* плашка демо для заказчика с Kwork: только для показа, в Тильду не переезжает, снимается по «убери плашку демо» */
   .demo-for { display: inline-flex; align-items: center; gap: .6rem; margin-bottom: var(--v-4); padding: .45rem .95rem;
-    background: rgb(240 243 245 / .94); border: 1px solid var(--v-hair-strong); border-radius: 999px;
+    background: rgb(238 240 242 / .94); border: 1px solid var(--v-hair-strong); border-radius: 999px;
     font-size: var(--v-t-sm); color: var(--v-ink); }
   .demo-for img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; display: block; }
   .demo-for b { font-weight: 600; }
@@ -117,7 +117,7 @@
   .title__cta { margin-top: var(--v-5); display: flex; flex-direction: column; align-items: flex-start; gap: var(--v-4); }
   /* цена одной колонкой под кнопкой, на плашке бумаги: никогда не лежит на фото */
   .title__price { font-size: var(--v-t-base); line-height: 1.45; max-width: 40ch; color: var(--v-ink); text-wrap: pretty;
-    background: rgb(240 243 245 / .92); border: 1px solid var(--v-hair-strong); border-radius: var(--v-radius); padding: .7rem .95rem .75rem; }
+    background: rgb(238 240 242 / .92); border: 1px solid var(--v-hair-strong); border-radius: var(--v-radius); padding: .7rem .95rem .75rem; }
   .title__price b { font-family: var(--v-font-display); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .title__price span { display: block; color: var(--v-ink-soft); }
   .title__foot { position: relative; z-index: 6; display: flex; justify-content: space-between; align-items: end; gap: var(--v-4); padding-top: var(--v-4); border-top: 1px solid var(--v-hair-strong); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
@@ -141,8 +141,8 @@
     .cover__stack { top: -7svh; bottom: auto; height: 64svh; }   /* планшет: дом в верхней половине */
     .v-page .cover__img { object-position: 62% 50%; }
     .cover__scrim { background:
-      linear-gradient(to top, rgb(240 243 245 / .97) 0%, rgb(240 243 245 / .97) 48%, rgb(240 243 245 / .8) 56%, rgb(240 243 245 / 0) 66%),
-      linear-gradient(to bottom, rgb(240 243 245 / .88) 0%, rgb(240 243 245 / 0) 20%); }
+      linear-gradient(to top, rgb(238 240 242 / .97) 0%, rgb(238 240 242 / .97) 48%, rgb(238 240 242 / .8) 56%, rgb(238 240 242 / 0) 66%),
+      linear-gradient(to bottom, rgb(238 240 242 / .88) 0%, rgb(238 240 242 / 0) 20%); }
     .cover .title { padding-top: var(--v-5); padding-bottom: var(--v-4); justify-content: flex-start; }
     .title__head { flex-direction: column; gap: var(--v-1); }
     .title__body { margin-top: auto; padding-block: 0 var(--v-4); }
@@ -208,12 +208,12 @@
   .inter__text .v-label { display: block; margin-bottom: var(--v-3); }
   .inter__text h2 { font-size: var(--v-t-3xl); }
   .inter__text p { margin-top: var(--v-4); max-width: 44ch; color: var(--v-ink-soft); }
-  .inter--wood { background: #c9a26b; --v-ink: #2a2921; --v-ink-soft: #6b5636; color: var(--v-ink); border-color: transparent;
-    --v-hair-strong: color-mix(in oklab, #2a2921 55%, transparent); }
-  .inter--wood .inter__num em { color: #2a2921; }
+  .inter--wood { background: var(--v-accent); --v-ink: #fbf6ef; --v-ink-soft: #f0dfc9; color: var(--v-ink); border-color: transparent;
+    --v-hair-strong: color-mix(in oklab, #fbf6ef 55%, transparent); }
+  .inter--wood .inter__num em { color: #fbf6ef; }
   /* глава 4 светлая (по просьбе Любови 12.12.2026): интертитр 4 – облако, глава 4 – белая */
-  .inter--dark { background: #f0f3f5; --v-ink: #2a2921; --v-ink-soft: #6b6a60; color: var(--v-ink);
-    --v-hair-strong: color-mix(in oklab, #2a2921 38%, transparent); }
+  .inter--dark { background: #171a1d; --v-ink: #f2f1ee; --v-ink-soft: #a7abb1; color: var(--v-ink); border-color: transparent;
+    --v-hair-strong: color-mix(in oklab, #f2f1ee 32%, transparent); }
   @media (max-width: 860px) {
     .inter { min-height: 46svh; padding-block: var(--v-7); }
     .inter__grid { grid-template-columns: 1fr; align-items: start; }
@@ -245,8 +245,8 @@
   @media (max-width: 1180px) {
     .facts > div { grid-template-columns: 1fr; gap: var(--v-1); }
   }
-  .chapter--dark { background: #ffffff; --v-ink: #2a2921; --v-ink-soft: #6b6a60; --v-surface: #f0f3f5; color: var(--v-ink);
-    --v-hair: color-mix(in oklab, #2a2921 16%, transparent); --v-hair-strong: color-mix(in oklab, #2a2921 38%, transparent);
+  .chapter--dark { background: #171a1d; --v-ink: #f2f1ee; --v-ink-soft: #a7abb1; --v-surface: #22262b; color: var(--v-ink);
+    --v-hair: color-mix(in oklab, #f2f1ee 16%, transparent); --v-hair-strong: color-mix(in oklab, #f2f1ee 32%, transparent);
     border-block: 1px solid var(--v-hair); }
   .chapter--dark .facts dt { letter-spacing: .005em; }
   @media (max-width: 860px) {
